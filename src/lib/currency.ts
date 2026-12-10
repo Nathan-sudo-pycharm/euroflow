@@ -11,3 +11,7 @@ export function asCents(n: number): Cents {
 }
   return n as Cents;
 }
+
+export function toMajorUnits(c: Cents): number {
+  return c / 100;
+}
